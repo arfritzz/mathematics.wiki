@@ -42,7 +42,7 @@ Complement
 
 LUB (a,b) -> a + b -> meet
 
-GUB (a,b) -> a . b -> join
+GLB (a,b) -> a . b -> join
 
 ## Glossary
 infimum (join) 
