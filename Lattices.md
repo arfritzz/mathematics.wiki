@@ -39,7 +39,9 @@ Complement
     * a+b = 1 
 
 ## Representation
+
 LUB (a,b) -> a + b -> meet
+
 GUB (a,b) -> a . b -> join
 
 ## Glossary
