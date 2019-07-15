@@ -6,9 +6,17 @@
 
 ## Properties
 * Idempotent
+    * a.a = a
+    * a+a = a
 * Communicative
+    * a.b = b.a
+    * a+b = b+a
 * Associative 
+    * (a.b).c = a.(b.c)
+    * (a+b)+c = a+(b+c)
 * Absorption
+    * a.(b+c) = a
+    * a+(b.c) = a
 * (sometimes!!) Distributive 
     * Leads you to great than or equal to OR less than or equal to
 
@@ -19,15 +27,16 @@ Distributive
 
 Bounded
 * Has greatest and least element
+* Not an infinite list
 
 Complete
 * Has least upper bound and greatest lower bound
+* Can be an infinite list
 
 Complement
 * a is a complement of b 
     * a.b = 0
     * a+b = 1 
-
 
 ## Representation
 LUB (a,b) -> a + b -> meet
