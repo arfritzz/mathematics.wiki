@@ -1,4 +1,4 @@
-#T he Question: 
+# The Question: 
 ### Should we model the target's list of protocols as a list or as a set?
 
 ## Lists
