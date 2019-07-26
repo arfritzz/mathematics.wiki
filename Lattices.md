@@ -3,9 +3,9 @@
 * a partial order (L, < ) : for all a,b (a pair of elements) an element of L
   has a least upper bound and a greatest lower bound
 Another Definition:
-* Let P be a non-empty ordered set. If the x \/ y and x /\ y exist for all x,y an element of P then P is a lattice.
+* Let P be a non-empty ordered set. If the x \\/ y and x /\ y exist for all x,y an element of P then P is a lattice.
     * /\ denotes greatest lower element
-    * \/ denotes least upper element
+    * \\/ denotes least upper element
 
 ## Properties
 * The connecting lemma
@@ -39,9 +39,8 @@ Bounded
 * Formal definition:
     * A lattice <L;\/,/\> possessing 0 and 1 where 
 
-Complete
-* Has least upper bound and greatest lower bound
-* Can be an infinite list
+Complete Lattice
+* a non-empty, ordered set P such that the join (supremum) and meet (infimum) exist for every subset S of PT
 
 Complement
 * a is a complement of b 
@@ -50,13 +49,20 @@ Complement
 
 ## Representation
 
-LUB (a,b) -> a + b -> meet
-
-GLB (a,b) -> a . b -> join
+* LUB (a,b) -> a + b -> meet
+* GLB (a,b) -> a . b -> join
+* /\ denotes greatest lower element
+* \\/ denotes least upper element
 
 ## Glossary
+homomorphism
+* let L and K be lattices. A map f: L -> K is said to be a homomorphism if f is join-preserving and meet-preserving. That is, for all a,b an element of L, f(a\\/b) = f(a)\\/f(b) and f(a/\b) = f(a)/\f(b).
+
 infimum (join) 
 * greatest lower bound
+
+isomorphism
+* a bijective homomorphism. If f: L -> K is a one-to-one homomorphism, then the sublattice f(L) of K is isomorphic to L and we refer to f as an **embedding** (of L into K)
 
 supremum (meet)
 * least upper bound
