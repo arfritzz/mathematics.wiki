@@ -1,10 +1,18 @@
 ## Overview
-
-* a partial order (L, < )
-* for all a,b (a pair of elements) an element of L
-* has a least upper bound and a greatest lower bound
+#### Formal Definition
+* a partial order (L, < ) : for all a,b (a pair of elements) an element of L
+  has a least upper bound and a greatest lower bound
+Another Definition:
+* Let P be a non-empty ordered set. If the x \/ y and x /\ y exist for all x,y an element of P then P is a lattice.
+    * /\ denotes greatest lower element
+    * \/ denotes least upper element
 
 ## Properties
+* The connecting lemma
+    * Let L be a lattice. Then the following are equivalent
+        * a <= b
+        * a \/ b = b
+        * a /\ b = a
 * Idempotent
     * a.a = a
     * a+a = a
@@ -28,6 +36,8 @@ Distributive
 Bounded
 * Has greatest and least element
 * Not an infinite list
+* Formal definition:
+    * A lattice <L;\/,/\> possessing 0 and 1 where 
 
 Complete
 * Has least upper bound and greatest lower bound
