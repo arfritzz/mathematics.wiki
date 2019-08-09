@@ -2,6 +2,8 @@
 #### Formal Definition
 * a partial order (L, < ) : for all a,b (a pair of elements) an element of L
   has a least upper bound and a greatest lower bound
+
+
 Another Definition:
 * Let P be a non-empty ordered set. If the x \\/ y and x /\ y exist for all x,y an element of P then P is a lattice.
     * /\ denotes greatest lower element
