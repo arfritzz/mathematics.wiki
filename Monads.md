@@ -25,4 +25,4 @@ Monads are like wrapping a value in a box, unwrapping the value from the box, an
 
 ### Works Cited 
 
-![Monad Functional Programming](https://www.webonise.com/monad-functional-programming)
+[Monad Functional Programming](https://www.webonise.com/monad-functional-programming)
